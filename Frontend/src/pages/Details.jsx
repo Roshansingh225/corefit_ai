@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSelector, useDispatch } from "react-redux"
 import useDietandExerciseRecomendation from "../hooks/useDietandExerciseRecomendation";
-import { setUserTodo } from "../../../../coreFit-Ai/src/store/authSlice";
+
+import { setUserTodo } from "../store/features/authSlice";
+
 
 function Details() {
 	const { state, userData } = useSelector(state => state.auth);
